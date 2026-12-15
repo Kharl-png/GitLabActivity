@@ -4,7 +4,9 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.WriteLine("Git Lab Activity - VS Code");
+            Console.WriteLine("Name: Leon Angelo Kharl A. Cañelas");
+            Console.WriteLine("Section: BSCS 2-4");
         }
     }
 }
